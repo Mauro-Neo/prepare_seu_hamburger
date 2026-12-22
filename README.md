@@ -1,27 +1,43 @@
 # Prepare Teu Hamburger
-Aplicação desenvolvida em Vue que simula o self atendimento de uma hamburgueria e também gerencia os pedidos.
 
-![Logo](./prepare_teu_hamburger.png)
+Aplicação em Vue que simula o autoatendimento de uma hamburgueria e o gerenciamento dos pedidos.
 
-## Project setup
-```
+![Tela do Prepare Teu Hamburger](./prepare_teu_hamburger.png)
+
+## Funcionalidades
+
+- Montar o hambúrguer escolhendo pão, carne e opcionais
+- Listar os pedidos feitos
+- Atualizar o status: Solicitado, Em produção ou Finalizado
+- Cancelar pedidos
+
+## Tecnologias
+
+- Vue 3 e Vue Router 4
+- JSON Server, como API de desenvolvimento
+
+## Como rodar
+
+É preciso ter Node.js e npm instalados.
+
+```bash
+git clone https://github.com/Mauro-Neo/prepare_seu_hamburger.git
+cd prepare_seu_hamburger
 npm install
 ```
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+Em um terminal, inicie a API (porta 3000):
 
-### Runs JSON Server started on PORT :3000.
-```
+```bash
 npm run backend
 ```
 
-### Compiles and minifies for production
-```
-npm run build
+Em outro, inicie a aplicação e abra o endereço mostrado no terminal:
+
+```bash
+npm run serve
 ```
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+## Autor
+
+Mauro Silva: [LinkedIn](https://www.linkedin.com/in/mauro-silva-2a5677184/) | [GitHub](https://github.com/Mauro-Neo)
